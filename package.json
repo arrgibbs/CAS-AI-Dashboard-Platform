@@ -1,0 +1,25 @@
+{
+  "name": "cas-generative-dashboard-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Secure AI-powered generative dashboard platform for cybersecurity, vendor risk, compliance, and executive reporting.",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "clean": "turbo run clean",
+    "dev:web": "turbo run dev --filter=@cas/web",
+    "dev:api": "turbo run dev --filter=@cas/api",
+    "build:web": "turbo run build --filter=@cas/web",
+    "build:api": "turbo run build --filter=@cas/api"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install:*)",
+      "Bash(npm --version)",
+      "Bash(npm install:*)",
+      "Bash(pnpm --version)",
+      "Bash(npm ls:*)",
+      "Bash(npm root:*)",
+      "Bash(pnpm approve-builds:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(where pnpm:*)",
+      "Bash(command -v pnpm)",
+      "Bash(npx tsc:*)",
+      "Bash(npx next:*)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(curl -s http://localhost:4000/health)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //F //PID 9784)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/login)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:4000/health)",
+      "Bash(curl -s -o /dev/null -w \"Login page: %{http_code}\" http://localhost:3000/login)",
+      "Bash(pnpm add:*)",
+      "Bash(node_modules/.bin/tsc.cmd --noEmit)"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "CAS Web (Next.js)",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["apps/web/dev.mjs"],
+      "port": 3000
+    },
+    {
+      "name": "CAS API (Express)",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["apps/api/dev.mjs"],
+      "port": 4000
+    }
+  ]
+}
